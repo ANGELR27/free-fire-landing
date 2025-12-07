@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Free Fire Experience</title>
+    <!-- Add Tailwind CSS via CDN for simplicity, or we can set it up properly later. 
+         Wait, the user has Tailwind utility classes in their code. 
+         Let's add the CDN for now to ensure it works immediately without complex setup 
+         or we can init tailwind. Given the desire for "Execute", CDN is a fast start, 
+         but for a "Project", local installation is better. 
+         I included tailwindcss in package.json, so I should set up postcss.config.js and tailwind.config.js 
+         But to be super safe and quick, I'll *also* add the CDN as a fallback inside the plan? 
+         No, let's do it properly. I'll write the config files in the next turn. 
+         For now let's just point to main.jsx -->
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </body>
+</html>
